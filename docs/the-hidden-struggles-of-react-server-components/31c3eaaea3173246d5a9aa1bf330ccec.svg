@@ -1,0 +1,94 @@
+<svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Title -->
+  <text x="300" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">
+    Client-Server Waterfalls: The Problem
+  </text>
+  
+  <!-- Problem Section -->
+  <g>
+    <!-- Problem Label -->
+    <rect x="100" y="60" width="100" height="30" fill="#dc2626" rx="5"/>
+    <text x="150" y="80" text-anchor="middle" font-size="14" font-weight="bold" fill="white">
+      🔴 PROBLEM
+    </text>
+    
+    <!-- Timeline -->
+    <line x1="100" y1="120" x2="500" y2="120" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="100" y="115" font-size="12" fill="#6b7280">0s</text>
+    <text x="200" y="115" font-size="12" fill="#6b7280">1s</text>
+    <text x="300" y="115" font-size="12" fill="#6b7280">2s</text>
+    <text x="400" y="115" font-size="12" fill="#6b7280">3s</text>
+    <text x="500" y="115" font-size="12" fill="#6b7280">4s</text>
+    
+    <!-- Waterfall bars -->
+    <!-- UserProfile -->
+    <rect x="100" y="140" width="100" height="25" fill="#ef4444" rx="3"/>
+    <text x="150" y="158" text-anchor="middle" font-size="11" fill="white">UserProfile</text>
+    
+    <!-- UserPosts waits -->
+    <rect x="200" y="140" width="100" height="25" fill="#f59e0b" rx="3"/>
+    <text x="250" y="158" text-anchor="middle" font-size="11" fill="white">UserPosts</text>
+    
+    <!-- UserStats waits more -->
+    <rect x="300" y="140" width="100" height="25" fill="#f59e0b" rx="3"/>
+    <text x="350" y="158" text-anchor="middle" font-size="11" fill="white">UserStats</text>
+    
+    <!-- Total time indicator -->
+    <line x1="100" y1="180" x2="400" y2="180" stroke="#dc2626" stroke-width="3"/>
+    <text x="250" y="200" text-anchor="middle" font-size="12" font-weight="bold" fill="#dc2626">
+      Total: 3+ seconds (Sequential loading)
+    </text>
+    
+
+  </g>
+  
+  <!-- Solution Section -->
+  <g>
+    <!-- Solution Label -->
+    <rect x="100" y="250" width="100" height="30" fill="#059669" rx="5"/>
+    <text x="150" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="white">
+      🟢 SOLUTION
+    </text>
+    
+    <!-- Timeline -->
+    <line x1="100" y1="310" x2="500" y2="310" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="100" y="305" font-size="12" fill="#6b7280">0s</text>
+    <text x="200" y="305" font-size="12" fill="#6b7280">1s</text>
+    <text x="300" y="305" font-size="12" fill="#6b7280">2s</text>
+    <text x="400" y="305" font-size="12" fill="#6b7280">3s</text>
+    <text x="500" y="305" font-size="12" fill="#6b7280">4s</text>
+    
+    <!-- Parallel bars -->
+    <rect x="100" y="330" width="100" height="25" fill="#10b981" rx="3"/>
+    <text x="150" y="348" text-anchor="middle" font-size="11" fill="white">UserProfile</text>
+    
+    <rect x="100" y="360" width="100" height="25" fill="#10b981" rx="3"/>
+    <text x="150" y="378" text-anchor="middle" font-size="11" fill="white">UserPosts</text>
+    
+    <rect x="100" y="390" width="100" height="25" fill="#10b981" rx="3"/>
+    <text x="150" y="408" text-anchor="middle" font-size="11" fill="white">UserStats</text>
+    
+    <!-- Total time indicator -->
+    <line x1="100" y1="430" x2="200" y2="430" stroke="#059669" stroke-width="3"/>
+    <text x="150" y="450" text-anchor="middle" font-size="12" font-weight="bold" fill="#059669">
+      Total: 1 second (Parallel loading)
+    </text>
+    
+
+  </g>
+  
+  <!-- Arrow -->
+  <path d="M 300 220 L 300 240" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280"/>
+    </marker>
+  </defs>
+  
+  <!-- Performance improvement callout -->
+  <circle cx="300" cy="375" r="35" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+  <text x="300" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">3x</text>
+  <text x="300" y="385" text-anchor="middle" font-size="10" fill="#1f2937">FASTER</text>
+</svg>
